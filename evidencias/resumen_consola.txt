@@ -1,0 +1,21 @@
+F10 PASS Opcion invalida del menu
+F11 PASS Salir del programa
+C01 PASS Registro y busqueda de punta a punta
+C02 PASS Entrada de tiempo negativa corregida
+C03 PASS Categoria invalida y nueva entrada
+C04 PASS Etiqueta vacia corregida
+C05 PASS Observacion de 101 caracteres corregida
+C06 PASS Tiempo decimal con coma
+C07 PASS Carga y estadisticas generales en consola
+C08 PASS Estadisticas comerciales en consola
+C09 PASS Demo no borra recorrido previo
+C10 PASS ID despues de eliminar en consola
+C11 PASS Modificacion en consola conserva ID
+C12 PASS Estadisticas sin datos en consola
+C13 PASS Entrada no numerica en menu
+C14 PASS Filtrado en consola
+C15 PASS Submenus con vuelta a principal
+C16 PASS ID inexistente desde consola
+C17 PASS Numeros y textos invalidos de ID
+C18 PASS EOF finaliza sin bloqueo
+TOTAL=20; PASS=20; FAIL=0

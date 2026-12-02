@@ -1,0 +1,89 @@
+ENTRADA:
+1
+1
+X
+1RES
+10
+
+2
+101
+Y
+2COM
+18
+
+4
+2
+1
+101
+5
+4
+
+SALIDA:
+
+=== APEX Move ===
+1. Gestion de mediciones
+2. Consulta y analisis
+3. Cargar datos de demostracion
+4. Salir
+Opcion: 
+=== Gestion ===
+1. Registrar medicion
+2. Modificar medicion
+3. Eliminar medicion
+4. Volver al menu principal
+Opcion: Etiqueta (1 a 40 caracteres): Categorias disponibles:
+1RES - Residencial
+2COM - Comercial
+3UNI - Universitaria
+Categoria (codigo): Tiempo del recorrido en minutos (1 a 120): Observacion (opcional, maximo 100 caracteres): Medicion registrada correctamente con ID 101.
+
+=== Gestion ===
+1. Registrar medicion
+2. Modificar medicion
+3. Eliminar medicion
+4. Volver al menu principal
+Opcion: ID de la medicion a modificar: Datos actuales:
+ID     Etiqueta                                  Categoria              Tiempo (min)    Observacion
+101    X                                         Residencial (1RES)     10.00           
+Etiqueta (1 a 40 caracteres): Categorias disponibles:
+1RES - Residencial
+2COM - Comercial
+3UNI - Universitaria
+Categoria (codigo): Tiempo del recorrido en minutos (1 a 120): Observacion (opcional, maximo 100 caracteres): Medicion 101 modificada correctamente.
+
+=== Gestion ===
+1. Registrar medicion
+2. Modificar medicion
+3. Eliminar medicion
+4. Volver al menu principal
+Opcion: 
+=== APEX Move ===
+1. Gestion de mediciones
+2. Consulta y analisis
+3. Cargar datos de demostracion
+4. Salir
+Opcion: 
+=== Consulta y analisis ===
+1. Buscar por identificador
+2. Mostrar todas las mediciones
+3. Mostrar mediciones por categoria
+4. Generar estadisticas
+5. Volver al menu principal
+Opcion: ID de la medicion a buscar: ID     Etiqueta                                  Categoria              Tiempo (min)    Observacion
+101    Y                                         Comercial (2COM)       18.00           
+
+=== Consulta y analisis ===
+1. Buscar por identificador
+2. Mostrar todas las mediciones
+3. Mostrar mediciones por categoria
+4. Generar estadisticas
+5. Volver al menu principal
+Opcion: 
+=== APEX Move ===
+1. Gestion de mediciones
+2. Consulta y analisis
+3. Cargar datos de demostracion
+4. Salir
+Opcion: Fin del programa.
+
+STDERR:

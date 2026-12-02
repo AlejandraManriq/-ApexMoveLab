@@ -1,0 +1,49 @@
+F01	Funcionamiento	Registrar recorrido	1RES;12 min;lista vacia	ID 101 y recorrido guardado	ID=101;cantidad=1	PASS
+F02	Funcionamiento	Buscar recorrido	ID 101 existente	Se devuelven los datos	ID=101;tiempo=12.00	PASS
+F03	Funcionamiento	Buscar ID inexistente	ID 999	nullptr y mensaje de no existe	nullptr y mensaje visible	PASS
+F04	Funcionamiento	Modificar recorrido	ID 101;tiempo 18	ID 101 conservado;tiempo 18	ID=101;tiempo=18.00	PASS
+F05	Funcionamiento	Eliminar recorrido	Eliminar ID 101	Sin registro y cantidad 0	cantidad=0;vacia=si	PASS
+F06	Funcionamiento	Mostrar recorridos	IDs 101 y 102	Aparecen ambos	Se visualizaron IDs 101 y 102	PASS
+F07	Funcionamiento	Filtrar por categoria	1RES:101;2COM:102	Solo ID 102 al filtrar 2COM	Solo aparece Comercial	PASS
+F08	Funcionamiento	Cargar datos de demostracion	Lista vacia	6 mediciones 101 a 106	cantidad=6;IDs=101..106	PASS
+F09	Funcionamiento	Registrar despues de eliminar	Registrar 101;eliminar;registrar	Siguiente ID 102	ID=102	PASS
+V01	Validacion	Tiempo negativo	-5 min	Rechazado	rechazado	PASS
+V02	Validacion	Tiempo igual a cero	0 min	Rechazado	rechazado	PASS
+V03	Validacion	Tiempo mayor al permitido	121 min	Rechazado	rechazado	PASS
+V04	Validacion	Tiempo minimo	1 min	Aceptado	ID 101;tiempo=1	PASS
+V05	Validacion	Tiempo maximo	120 min	Aceptado	ID 101;tiempo=120	PASS
+V06	Validacion	Tiempo decimal	12.5 min	Aceptado	tiempo=12.50	PASS
+V07	Validacion	Categoria invalida	codigo 4	Rechazado	rechazado	PASS
+V08	Validacion	Etiqueta vacia	etiqueta vacia	Rechazada	rechazada	PASS
+V09	Validacion	Etiqueta muy larga	41 caracteres	Rechazada	rechazada	PASS
+V10	Validacion	Observacion muy larga	101 caracteres	Rechazada	rechazada	PASS
+V11	Validacion	Observacion vacia	observacion vacia	Aceptada	ID 101;observacion vacia	PASS
+V12	Validacion	Clasificacion limite inferior	8 min	Esperado	esperado	PASS
+V13	Validacion	Clasificacion limite superior	20 min	Esperado	esperado	PASS
+E01	Estadistica	Estadisticas generales	6;8;20;24;12;14	n6;media14;mediana13;desv6.32;bajo1;esperado4;alto1	n=6;media=14;mediana=13;desv=6.32;1/4/1	PASS
+E02	Estadistica	Estadisticas residenciales	6;8	n2;media7;mediana7;desv1;bajo1;esperado1	n=2;media=7;mediana=7;desv=1;1/1/0	PASS
+E03	Estadistica	Estadisticas comerciales	20;24	n2;media22;mediana22;desv2;esperado1;alto1	n=2;media=22;mediana=22;desv=2;0/1/1	PASS
+E04	Estadistica	Estadisticas universitarias	12;14	n2;media13;mediana13;desv1;esperado2	n=2;media=13;mediana=13;desv=1;0/2/0	PASS
+E05	Estadistica	Estadisticas sin registros	Lista vacia	Mensaje sin division por cero	mensaje sin calcular media	PASS
+A01	Adicional	Mediana con tres datos	2;3;100	3	3.00	PASS
+A02	Adicional	Mediana con repetidos	5;5;12;12	8.5	8.50	PASS
+A03	Adicional	Categoria con un dato	1RES=14	media/mediana14;desv0	mediana=14;desv=0	PASS
+A04	Adicional	Categoria sin mediciones	Solo 1RES;consultar 2COM	Sin datos categoria	sin mediciones 2COM	PASS
+A05	Adicional	ID despues de limpiar	insertar 101;limpiar;insertar	102	ID=102	PASS
+A06	Adicional	Modificacion invalida sin cambios	Modificar 101 con 121 min	No modifica nada	valor inicial intacto	PASS
+A07	Adicional	ID no avanza con insercion invalida	121 min;despues 10 min	Primer valido obtiene 101	invalido=-1;valido=101	PASS
+A08	Adicional	Eliminar cabeza medio cola	4 nodos;eliminar 101,103,104	Solo 102 enlazado	solo ID 102	PASS
+A09	Adicional	Demo no se duplica	Cargar dos veces	Segunda carga rechazada	6 registros;segunda carga rechazada	PASS
+A10	Adicional	Demo no borra registros	Existe ID 101; intentar demo	Lista intacta	ID 101 original intacto	PASS
+A11	Adicional	NaN rechazado	valor NaN	Invalido	rechazado	PASS
+A12	Adicional	Infinito rechazado	valor +infinito	Invalido	rechazado	PASS
+A13	Adicional	Umbrales cercanos	7.9999;8;20;20.0001	bajo;esperado;esperado;alto	bajo/esperado/esperado/alto	PASS
+A14	Adicional	Repetidos en mediana filtrada	1RES:6,6,8;2COM:100	mediana 1RES=6	6.00	PASS
+A15	Adicional	Porcentajes exactos	3 bajos;0 esperados	100 por ciento	100.00%	PASS
+A16	Adicional	Lista de 100 registros	100 valores alternos 2 y 120	media y mediana 61	n=100;media=61;mediana=61	PASS
+A17	Adicional	Eliminar ID inexistente	Lista con 101;eliminar 999	Sin alteracion	cantidad=1	PASS
+A18	Adicional	Busquedas vacias	Lista vacia;ID 101	nullptr	nullptr	PASS
+A19	Adicional	Mediana aleatoria contrastada	80 conjuntos de datos	Coincide con ordenacion de referencia	80 grupos correctos	PASS
+A20	Adicional	Limites de texto UTF-8	40 y 41 caracteres acentuados	40 si;41 no	40 aceptados;41 rechazados	PASS
+A21	Adicional	Etiqueta con solo espacios	etiqueta con espacios y tabuladores	Rechazada sin consumir ID	Rechazada;primer ID valido=101	PASS
+A22	Adicional	Alineacion de etiqueta de 40 caracteres	Etiqueta de 40 letras	Categoria en columna separada	Etiqueta de 40;dos espacios antes de categoria	PASS

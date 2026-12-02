@@ -1,0 +1,42 @@
+ENTRADA:
+1
+4
+2
+5
+4
+
+SALIDA:
+
+=== APEX Move ===
+1. Gestion de mediciones
+2. Consulta y analisis
+3. Cargar datos de demostracion
+4. Salir
+Opcion: 
+=== Gestion ===
+1. Registrar medicion
+2. Modificar medicion
+3. Eliminar medicion
+4. Volver al menu principal
+Opcion: 
+=== APEX Move ===
+1. Gestion de mediciones
+2. Consulta y analisis
+3. Cargar datos de demostracion
+4. Salir
+Opcion: 
+=== Consulta y analisis ===
+1. Buscar por identificador
+2. Mostrar todas las mediciones
+3. Mostrar mediciones por categoria
+4. Generar estadisticas
+5. Volver al menu principal
+Opcion: 
+=== APEX Move ===
+1. Gestion de mediciones
+2. Consulta y analisis
+3. Cargar datos de demostracion
+4. Salir
+Opcion: Fin del programa.
+
+STDERR:

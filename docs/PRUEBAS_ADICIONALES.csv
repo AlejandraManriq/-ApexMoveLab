@@ -1,0 +1,41 @@
+﻿ID,Tipo,Prueba,Datos utilizados,Resultado esperado,Resultado obtenido,Estado,Evidencia
+A01,Adicional,Mediana con tres datos,2;3;100,3,3.00,PASS,pruebas_unitarias.tsv
+A02,Adicional,Mediana con repetidos,5;5;12;12,8.5,8.50,PASS,pruebas_unitarias.tsv
+A03,Adicional,Categoria con un dato,1RES=14,media/mediana14;desv0,mediana=14;desv=0,PASS,pruebas_unitarias.tsv
+A04,Adicional,Categoria sin mediciones,Solo 1RES;consultar 2COM,Sin datos categoria,sin mediciones 2COM,PASS,pruebas_unitarias.tsv
+A05,Adicional,ID despues de limpiar,insertar 101;limpiar;insertar,102,ID=102,PASS,pruebas_unitarias.tsv
+A06,Adicional,Modificacion invalida sin cambios,Modificar 101 con 121 min,No modifica nada,valor inicial intacto,PASS,pruebas_unitarias.tsv
+A07,Adicional,ID no avanza con insercion invalida,121 min;despues 10 min,Primer valido obtiene 101,invalido=-1;valido=101,PASS,pruebas_unitarias.tsv
+A08,Adicional,Eliminar cabeza medio cola,"4 nodos;eliminar 101,103,104",Solo 102 enlazado,solo ID 102,PASS,pruebas_unitarias.tsv
+A09,Adicional,Demo no se duplica,Cargar dos veces,Segunda carga rechazada,6 registros;segunda carga rechazada,PASS,pruebas_unitarias.tsv
+A10,Adicional,Demo no borra registros,Existe ID 101; intentar demo,Lista intacta,ID 101 original intacto,PASS,pruebas_unitarias.tsv
+A11,Adicional,NaN rechazado,valor NaN,Invalido,rechazado,PASS,pruebas_unitarias.tsv
+A12,Adicional,Infinito rechazado,valor +infinito,Invalido,rechazado,PASS,pruebas_unitarias.tsv
+A13,Adicional,Umbrales cercanos,7.9999;8;20;20.0001,bajo;esperado;esperado;alto,bajo/esperado/esperado/alto,PASS,pruebas_unitarias.tsv
+A14,Adicional,Repetidos en mediana filtrada,"1RES:6,6,8;2COM:100",mediana 1RES=6,6.00,PASS,pruebas_unitarias.tsv
+A15,Adicional,Porcentajes exactos,3 bajos;0 esperados,100 por ciento,100.00%,PASS,pruebas_unitarias.tsv
+A16,Adicional,Lista de 100 registros,100 valores alternos 2 y 120,media y mediana 61,n=100;media=61;mediana=61,PASS,pruebas_unitarias.tsv
+A17,Adicional,Eliminar ID inexistente,Lista con 101;eliminar 999,Sin alteracion,cantidad=1,PASS,pruebas_unitarias.tsv
+A18,Adicional,Busquedas vacias,Lista vacia;ID 101,nullptr,nullptr,PASS,pruebas_unitarias.tsv
+A19,Adicional,Mediana aleatoria contrastada,80 conjuntos de datos,Coincide con ordenacion de referencia,80 grupos correctos,PASS,pruebas_unitarias.tsv
+A20,Adicional,Limites de texto UTF-8,40 y 41 caracteres acentuados,40 si;41 no,40 aceptados;41 rechazados,PASS,pruebas_unitarias.tsv
+A21,Adicional,Etiqueta con solo espacios,etiqueta con espacios y tabuladores,Rechazada sin consumir ID,Rechazada;primer ID valido=101,PASS,pruebas_unitarias.tsv
+A22,Adicional,Alineacion de etiqueta de 40 caracteres,Etiqueta de 40 letras,Categoria en columna separada,Etiqueta de 40;dos espacios antes de categoria,PASS,pruebas_unitarias.tsv
+C01,Consola,Registro y busqueda de punta a punta,1 / 1 / Residencial prueba / 1RES / 12 / Normal / 4 / 2,registrada correctamente con ID 101; Residencial prueba; 12.00; Fin del programa.,registrada correctamente con ID 101; Residencial prueba; 12.00; Fin del programa.,PASS,consola_C01.txt
+C02,Consola,Entrada de tiempo negativa corregida,1 / 1 / X / 1RES / -5 / 12 /  / 4,Tiempo invalido; registrada correctamente con ID 101,Tiempo invalido; registrada correctamente con ID 101,PASS,consola_C02.txt
+C03,Consola,Categoria invalida y nueva entrada,1 / 1 / X / 4 / 1RES / 12 /  / 4,Categoria invalida; registrada correctamente con ID 101,Categoria invalida; registrada correctamente con ID 101,PASS,consola_C03.txt
+C04,Consola,Etiqueta vacia corregida,1 / 1 /  / X / 1RES / 12 /  / 4,Etiqueta invalida; registrada correctamente con ID 101,Etiqueta invalida; registrada correctamente con ID 101,PASS,consola_C04.txt
+C05,Consola,Observacion de 101 caracteres corregida,1 / 1 / X / 1RES / 12 / xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx /  / 4,Observacion invalida; registrada correctamente con ID 101,Observacion invalida; registrada correctamente con ID 101,PASS,consola_C05.txt
+C06,Consola,Tiempo decimal con coma,"1 / 1 / X / 1RES / 12,5 /  / 4 / 2",registrada correctamente con ID 101; 12.50,registrada correctamente con ID 101; 12.50,PASS,consola_C06.txt
+C07,Consola,Carga y estadisticas generales en consola,3 / 2 / 4 / 1 / 3 / 5 / 4,Se cargaron 6; Cantidad de mediciones: 6; Media: 14.00; Mediana: 13.00; Desviacion estandar poblacional: 6.32; Bajos: 1 (16.67%); Esperados: 4 (66.67%); Altos: 1 (16.67%),Se cargaron 6; Cantidad de mediciones: 6; Media: 14.00; Mediana: 13.00; Desviacion estandar poblacional: 6.32; Bajos: 1 (16.67%); Esperados: 4 (66.67%); Altos: 1 (16.67%),PASS,consola_C07.txt
+C08,Consola,Estadisticas comerciales en consola,3 / 2 / 4 / 2 / 2COM / 3 / 5 / 4,Comercial (2COM); Cantidad de mediciones: 2; Media: 22.00; Mediana: 22.00; Desviacion estandar poblacional: 2.00; Bajos: 0 (0.00%); Esperados: 1 (50.00%); Altos: 1 (50.00%),Comercial (2COM); Cantidad de mediciones: 2; Media: 22.00; Mediana: 22.00; Desviacion estandar poblacional: 2.00; Bajos: 0 (0.00%); Esperados: 1 (50.00%); Altos: 1 (50.00%),PASS,consola_C08.txt
+C09,Consola,Demo no borra recorrido previo,1 / 1 / Original / 1RES / 10 /  / 4 / 3,No se cargaron datos: la lista debe estar vacia.; Original,No se cargaron datos: la lista debe estar vacia.; Original,PASS,consola_C09.txt
+C10,Consola,ID despues de eliminar en consola,1 / 1 / X / 1RES / 10 /  / 3 / 101,registrada correctamente con ID 101; eliminada correctamente; registrada correctamente con ID 102,registrada correctamente con ID 101; eliminada correctamente; registrada correctamente con ID 102,PASS,consola_C10.txt
+C11,Consola,Modificacion en consola conserva ID,1 / 1 / X / 1RES / 10 /  / 2 / 101,Medicion 101 modificada correctamente; Y; Comercial (2COM); 18.00,Medicion 101 modificada correctamente; Y; Comercial (2COM); 18.00,PASS,consola_C11.txt
+C12,Consola,Estadisticas sin datos en consola,2 / 4 / 1 / 3 / 5 / 4,Cantidad de mediciones: 0; No existen mediciones para calcular estadisticas.,Cantidad de mediciones: 0; No existen mediciones para calcular estadisticas.,PASS,consola_C12.txt
+C13,Consola,Entrada no numerica en menu,abc / 4,Opcion invalida.; Fin del programa.,Opcion invalida.; Fin del programa.,PASS,consola_C13.txt
+C14,Consola,Filtrado en consola,3 / 2 / 3 / 2COM / 5 / 4,Recorrido comercial 1; Recorrido comercial 2,Recorrido comercial 1; Recorrido comercial 2,PASS,consola_C14.txt
+C15,Consola,Submenus con vuelta a principal,1 / 4 / 2 / 5 / 4,=== Gestion ===; === Consulta y analisis ===; Fin del programa.,=== Gestion ===; === Consulta y analisis ===; Fin del programa.,PASS,consola_C15.txt
+C16,Consola,ID inexistente desde consola,2 / 1 / 999 / 5 / 4,No existe una medicion con el ID 999.,No existe una medicion con el ID 999.,PASS,consola_C16.txt
+C17,Consola,Numeros y textos invalidos de ID,2 / 1 / abc / -5 / 999 / 5 / 4,Identificador invalido; No existe una medicion con el ID 999.,Identificador invalido; No existe una medicion con el ID 999.,PASS,consola_C17.txt
+C18,Consola,EOF finaliza sin bloqueo,EOF,Codigo 0 y finalizacion,codigo=0;fin=True,PASS,consola_C18.txt

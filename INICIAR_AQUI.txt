@@ -1,0 +1,13 @@
+APEX MOVE - VERSION FINAL AUDITADA (FASE 1)
+
+1. Abre README.md para las instrucciones completas.
+2. En Windows, abre Visual Studio 2022 -> Archivo -> Abrir -> Carpeta.
+3. Selecciona esta carpeta, la que contiene CMakeLists.txt.
+4. Selecciona ApexMoveLab como ejecutable y ejecuta con Ctrl+F5.
+5. Prueba registrar, buscar, modificar, eliminar y cargar los 6 datos de demostracion.
+6. Revisa docs/INFORME_DE_PRUEBAS.pdf y docs/AUDITORIA_FINAL_Y_ENTREGA.md.
+7. Actualiza los registros existentes de Notion; no importes el CSV para duplicarlos.
+
+VERIFICACION: 69/69 pruebas automatizadas pasaron en Linux.
+PENDIENTE: ejecucion en el Windows del equipo y actualizacion de Notion.
+Este paquete NO modifica automaticamente el GitHub de Alejo.

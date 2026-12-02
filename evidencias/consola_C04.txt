@@ -1,0 +1,45 @@
+ENTRADA:
+1
+1
+
+X
+1RES
+12
+
+4
+4
+
+SALIDA:
+
+=== APEX Move ===
+1. Gestion de mediciones
+2. Consulta y analisis
+3. Cargar datos de demostracion
+4. Salir
+Opcion: 
+=== Gestion ===
+1. Registrar medicion
+2. Modificar medicion
+3. Eliminar medicion
+4. Volver al menu principal
+Opcion: Etiqueta (1 a 40 caracteres): Etiqueta invalida: debe tener entre 1 y 40 caracteres.
+Etiqueta (1 a 40 caracteres): Categorias disponibles:
+1RES - Residencial
+2COM - Comercial
+3UNI - Universitaria
+Categoria (codigo): Tiempo del recorrido en minutos (1 a 120): Observacion (opcional, maximo 100 caracteres): Medicion registrada correctamente con ID 101.
+
+=== Gestion ===
+1. Registrar medicion
+2. Modificar medicion
+3. Eliminar medicion
+4. Volver al menu principal
+Opcion: 
+=== APEX Move ===
+1. Gestion de mediciones
+2. Consulta y analisis
+3. Cargar datos de demostracion
+4. Salir
+Opcion: Fin del programa.
+
+STDERR:
