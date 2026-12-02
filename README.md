@@ -80,6 +80,7 @@ Para ejecutar las pruebas desde la terminal de VS Code, después de compilar en 
 Python 3 es necesario para ejecutar las pruebas automatizadas de consola; el programa principal funciona sin Python.
 
 Las pruebas funcionales, sus resultados esperados y las evidencias de ejecución también se documentan en Notion.
+📋 [Ver pruebas y evidencias en Notion](https://guiltless-foundation-a16.notion.site/408a5995bd0a8033b9abde5f121ea262?v=408a5995bd0a8050b0c6000c09c05eec&source=copy_link)
 
 ## Estadísticas
 
